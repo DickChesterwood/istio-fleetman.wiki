@@ -3,6 +3,7 @@ Course Plan
 
 We're going to have a series of scenarios, angled to where a specific feature of Istio can help. Here's the list, I'll mark off progress as I go along...
 
+[Tags Inventory](https://github.com/DickChesterwood/istio-fleetman/wiki/Tags-Inventory)
 
 Traffic Management
 ------------------
