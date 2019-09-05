@@ -9,7 +9,7 @@ Traffic Management
 
 ### Destination Rule
 
- * Canary on the web front end. Q: Do we need the Istio Gateway for this? I believe we've answered this already but I want a double check (could make for a much cleaner "startup" scenario)
+ * [Scenario 1](https://github.com/DickChesterwood/istio-fleetman/wiki/1:-Canary-on-the-front-page): Canary on the web front end. Q: Do we need the Istio Gateway for this? I believe we've answered this already but I want a double check (could make for a much cleaner "startup" scenario)
  * Canary on a backend microservice
  * Header for a specific user (front end only)
 
