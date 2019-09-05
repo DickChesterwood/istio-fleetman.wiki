@@ -6,5 +6,5 @@ We need a:
 
 * VirtualService
 * DestinationRule
-* IngressGateway??
+* IngressGateway (this will need to be done in advance I think?)
 
