@@ -8,3 +8,4 @@ We need a:
 * DestinationRule
 * IngressGateway (this will need to be done in advance I think?)
 
+(pick up here, I want to bottom out the ingress stuff; also, it's probably more valuable to back off and do this with bare Envoy first).
