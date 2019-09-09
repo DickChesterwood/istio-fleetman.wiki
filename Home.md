@@ -34,6 +34,10 @@ Traffic Management
 
  * show a call to a remote system somewhere. (need an idea on what?) Want to switch off external calls generally. 
 
+### External Services 
+
+* let's add in a very brittle external service over which we have no control. We can make a service entry for it, inject some faults and check that we're tolerant to failure. THEN, we can finally add a retry in Istio to paper over the crack!
+
 Policies:
 ---------
 
