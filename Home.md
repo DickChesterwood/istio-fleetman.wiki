@@ -5,6 +5,15 @@ We're going to have a series of scenarios, angled to where a specific feature of
 
 [Tags Inventory](https://github.com/DickChesterwood/istio-fleetman/wiki/Tags-Inventory)
 
+Warm up
+-------
+
+Demo: obscure problem with a microservice is causing a system slowdown. What's going on?
+
+We use Grafana to trace the faulty microservice.
+
+Perhaps also we can using tracing here.
+
 Traffic Management
 ------------------
 
