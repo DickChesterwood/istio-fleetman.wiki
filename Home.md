@@ -10,9 +10,9 @@ Warm up
 
 Demo: obscure problem with a microservice is causing a system slowdown. What's going on?
 
-We use Grafana to trace the faulty microservice.
+I want this to be a quick start with Istio, a quick win to sell its features. I need to be careful to keep my powder dry though - using grafana, jaeger AND kiali at once would be overkill I think.  Maybe a short look at them???
 
-Perhaps also we can using tracing here.
+Aim: 20 minutes all in, brief overview of Istio, followed by the install of the demo system and then onto the scenario.
 
 Traffic Management
 ------------------
