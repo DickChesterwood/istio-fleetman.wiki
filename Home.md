@@ -14,6 +14,8 @@ I want this to be a quick start with Istio, a quick win to sell its features. I 
 
 Aim: 20 minutes all in, brief overview of Istio, followed by the install of the demo system and then onto the scenario.
 
+To add: I think it would be better to semi-resolve this situation, so I suggest that we rewire around the blockage. We can provide the yaml for this maybe....either a timeout or just a straight fault (you can throw 200 as a fault).
+
 Traffic Management
 ------------------
 
