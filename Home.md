@@ -16,6 +16,19 @@ Aim: 20 minutes all in, brief overview of Istio, followed by the install of the 
 
 To add: I think it would be better to semi-resolve this situation, so I suggest that we rewire around the blockage. We can provide the yaml for this maybe....either a timeout or just a straight fault (you can throw 200 as a fault).
 
+Telemetry
+---------
+
+This was scheduled to be later in the course, but it was brought forward so we can use these tools in later demos.
+Tag :6 used here.
+
+### Metrics
+### Logs
+### Distributed Tracing
+### Visualizing the Mesh
+
+No special code was needed here, we decided not to use a faulty system as that put too much strain on minikube.
+
 Traffic Management
 ------------------
 
@@ -63,17 +76,6 @@ Policies:
 ### Black/Whitelisting
 
  * how this is different to authorization in security.
-
-Telemetry
----------
-
-### Metrics
-
-### Logs
-
-### Distributed Tracing
-
-### Visualizing the Mesh
 
 Security:
 ---------
