@@ -22,6 +22,8 @@ Telemetry
 This was scheduled to be later in the course, but it was brought forward so we can use these tools in later demos.
 Tag :6 used here.
 
+A further tag, :6-no-propagation, was created to demonstrate what happens if the tracing headers are not propagated.
+
 ### Metrics
 ### Logs
 ### Distributed Tracing
