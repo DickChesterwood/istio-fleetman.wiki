@@ -26,20 +26,27 @@ A further tag, :6-no-propagation, was created to demonstrate what happens if the
 
 No special code was needed here, we decided not to use a faulty system as that put too much strain on minikube.
 
-Traffic Management
+Scenario 2: VirtualServices and Destination Rules
+------------------
+Tag :7, Filming Sequence 5
+
+Deploy a new version of the staff service, in a weighted canary.
+
+Scenario 3: Ingress Gateways
 ------------------
 
-### VirtualServices and Destination Rules
+Tag :8, Filming Sequence 6
 
-###
+Deploy a new version of the front end. With a world beating explanation of why Istio needs an ingress gateway!
 
- * [Scenario 2](https://github.com/DickChesterwood/istio-fleetman/wiki/1:-Canary-on-the-front-page): Canary on the web front end. Q: Do we need the Istio Gateway for this? I believe we've answered this already but I want a double check (could make for a much cleaner "startup" scenario)
- * Canary on a backend microservice
- * Header for a specific user (front end only)
+Scenario 4: Dark Releases
+------------------------
 
-### Envoy Filter
+Could re-use Tag :7 here.
 
- * might do this as part of envoy session. Use AOP as way in, so could do some trivial tracing as demo
+
+
+
 
 ### Fault Injection
 
