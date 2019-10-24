@@ -16,27 +16,24 @@ Aim: 20 minutes all in, brief overview of Istio, followed by the install of the 
 
 To add: I think it would be better to semi-resolve this situation, so I suggest that we rewire around the blockage. We can provide the yaml for this maybe....either a timeout or just a straight fault (you can throw 200 as a fault).
 
-Telemetry
----------
+Scenario 1: Telemetry
+---------------------
 
 This was scheduled to be later in the course, but it was brought forward so we can use these tools in later demos.
 Tag :6 used here.
 
 A further tag, :6-no-propagation, was created to demonstrate what happens if the tracing headers are not propagated.
 
-### Metrics
-### Logs
-### Distributed Tracing
-### Visualizing the Mesh
-
 No special code was needed here, we decided not to use a faulty system as that put too much strain on minikube.
 
 Traffic Management
 ------------------
 
-### Destination Rule
+### VirtualServices and Destination Rules
 
- * [Scenario 1](https://github.com/DickChesterwood/istio-fleetman/wiki/1:-Canary-on-the-front-page): Canary on the web front end. Q: Do we need the Istio Gateway for this? I believe we've answered this already but I want a double check (could make for a much cleaner "startup" scenario)
+###
+
+ * [Scenario 2](https://github.com/DickChesterwood/istio-fleetman/wiki/1:-Canary-on-the-front-page): Canary on the web front end. Q: Do we need the Istio Gateway for this? I believe we've answered this already but I want a double check (could make for a much cleaner "startup" scenario)
  * Canary on a backend microservice
  * Header for a specific user (front end only)
 
