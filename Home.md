@@ -28,21 +28,24 @@ No special code was needed here, we decided not to use a faulty system as that p
 
 Scenario 2: VirtualServices and Destination Rules
 ------------------
-Tag :7, Filming Sequence 5
+Tag :6, Filming Sequence 5
 
 Deploy a new version of the staff service, in a weighted canary.
+
+(No new tags were needed here except :6-placeholder for the non canary version)
 
 Scenario 3: Ingress Gateways
 ------------------
 
-Tag :8, Filming Sequence 6
+Tag :6, Filming Sequence 6
 
 Deploy a new version of the front end. With a world beating explanation of why Istio needs an ingress gateway!
+
+(again no new tags needed except the canary, 6-experimental)
 
 Scenario 4: Dark Releases
 ------------------------
 
-Could re-use Tag :7 here.
 
 
 
